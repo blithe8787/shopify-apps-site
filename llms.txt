@@ -1,0 +1,8 @@
+# woozenlab Shopify apps
+
+woozenlab builds Shopify apps for online stores. First app: a free shipping threshold progress bar and shipping estimate shown on product pages and cart.
+
+- Product: Free Shipping Bar & Shipping Estimate
+- Plans: Free ($0), Pro ($9.9/mo or $99/yr, 14-day trial), Pro+ ($19.9/mo, coming soon)
+- Contact: service@woozenlab.com
+- Legal: /privacy.html, /terms.html
