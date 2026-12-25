@@ -6,3 +6,13 @@ woozenlab builds Shopify apps for online stores. First app: a free shipping thre
 - Plans: Free ($0), Pro ($9.9/mo or $99/yr, 14-day trial), Pro+ ($19.9/mo, coming soon)
 - Contact: service@woozenlab.com · +86 155 9901 2283
 - Legal: /privacy.html, /terms.html
+
+## Pages
+
+- / — Product overview: features, three-step setup, plans and FAQ.
+- /free-shipping-bar.html — Free shipping bar that shows the remaining amount to the threshold on product pages and cart.
+- /free-shipping-threshold.html — Set a free shipping threshold by amount or weight, with region-specific rules.
+- /cart-progress-bar.html — Cart progress bar that follows the cart total and updates on item, quantity or region changes.
+- /shipping-estimate.html — Flat or weight-based shipping estimate shown before checkout, with region-aware rates.
+- /upsell-progress-bar.html — Threshold nudge with an optional add-on recommendation slot on the higher plan.
+- /changelog.html — Release notes for the app.

@@ -21,9 +21,17 @@ Two supported routes:
 
 ## Files
 - `index.html` — landing page (features, how it works, pricing, FAQ)
+- `free-shipping-bar.html` — keyword landing: free shipping bar
+- `free-shipping-threshold.html` — keyword landing: threshold settings
+- `cart-progress-bar.html` — keyword landing: cart progress bar
+- `shipping-estimate.html` — keyword landing: shipping estimate
+- `upsell-progress-bar.html` — keyword landing: add-on progress bar
+- `changelog.html` — release notes
 - `privacy.html` / `terms.html` — legal
 - `assets/` — CSS, JS, SVG icons
 - `robots.txt`, `sitemap.xml`, `llms.txt` — discovery
+
+> Note: the five keyword landing pages and `changelog.html` are authored locally; deploy happens on push to `main`.
 
 ## Brand
 Developer: woozenlab (blithe), Suzhou, Jiangsu, China · contact service@woozenlab.com

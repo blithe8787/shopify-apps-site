@@ -129,6 +129,9 @@ img { max-width: 100%; display: block; }
 .card .tagline { color: var(--muted); margin: 0 0 16px; }
 .card .price-line { font-size: 14px; color: var(--muted); margin: 0 0 16px; }
 .card .price-line strong { color: var(--text); }
+a.card { color: var(--text); transition: border-color .15s, transform .15s; }
+a.card:hover { text-decoration: none; border-color: var(--accent); transform: translateY(-2px); }
+a.card h3 { color: var(--text); }
 
 /* Pricing */
 .price-card h3 { font-size: 18px; color: var(--muted); font-weight: 600; margin-bottom: 10px; }

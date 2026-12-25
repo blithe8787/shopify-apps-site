@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cart Progress Bar for Shopify · woozenlab</title>
+  <meta name="description" content="A cart progress bar that tracks the free shipping threshold and updates when items, quantity or region change." />
+  <link rel="canonical" href="https://app.woozenlab.com/cart-progress-bar.html" />
+  <link rel="icon" href="assets/img/icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Cart Progress Bar for Shopify · woozenlab" />
+  <meta property="og:description" content="A cart progress bar that follows the cart total toward the free shipping threshold, in the cart page and drawer." />
+  <meta property="og:url" content="https://app.woozenlab.com/cart-progress-bar.html" />
+  <meta property="og:image" content="https://app.woozenlab.com/assets/img/og-cover.png" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">
+        <img src="assets/img/icon.svg" alt="woozenlab logo" />
+        woozenlab
+      </a>
+      <nav class="nav">
+        <a href="index.html#features">Features</a>
+        <a href="index.html#pricing">Pricing</a>
+        <a href="changelog.html">Changelog</a>
+        <a href="mailto:service@woozenlab.com">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="detail-head">
+      <div class="container">
+        <span class="eyebrow">Cart progress bar</span>
+        <h1>A cart progress bar that follows the cart total</h1>
+        <p>Track the free shipping threshold as the shopper builds the cart, and refresh the message after add-to-cart, quantity changes or region switches. Works on the cart page and in cart drawers.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cards">
+          <div class="card">
+            <div class="card-head"><img src="assets/img/feat-cart.svg" alt="" /></div>
+            <h3>Reads the cart subtotal</h3>
+            <p class="tagline">The bar computes the remaining amount from the current cart subtotal, so the progress matches what the shopper has added.</p>
+          </div>
+          <div class="card">
+            <div class="card-head"><img src="assets/img/feat-bar.svg" alt="" /></div>
+            <h3>Refreshes on cart changes</h3>
+            <p class="tagline">The progress updates after adding an item, changing quantity, or switching region, rather than showing a static message.</p>
+          </div>
+          <div class="card">
+            <div class="card-head"><img src="assets/img/feat-region.svg" alt="" /></div>
+            <h3>Cart page and drawer</h3>
+            <p class="tagline">The bar can appear on the cart page and, where the theme supports it, inside the cart drawer, with no template edits.</p>
+          </div>
+          <div class="card">
+            <div class="card-head"><img src="assets/img/feat-style.svg" alt="" /></div>
+            <h3>Responsive by default</h3>
+            <p class="tagline">The layout adapts to mobile and desktop, so the remaining amount and message stay readable on smaller screens.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">How it follows the cart</h2>
+        <ol class="dm-steps">
+          <li><strong>1. Read the cart</strong>The bar picks up the current subtotal, currency and selected region.</li>
+          <li><strong>2. Compute progress</strong>It shows the share of the threshold reached and the amount left to add.</li>
+          <li><strong>3. Stay in sync</strong>When the cart changes, the bar refreshes and switches to the free-shipping message when qualified.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container faq">
+        <h2 class="section-title">Frequently asked questions</h2>
+        <details>
+          <summary>Does it work with cart drawers?</summary>
+          <p>Where the theme renders a cart drawer, the bar can be placed there as well. After a theme update, re-check both the cart page and the drawer.</p>
+        </details>
+        <details>
+          <summary>Does the bar update when quantity changes?</summary>
+          <p>Yes. The progress recalculates after quantity changes, removals and add-to-cart events, so it reflects the latest cart total.</p>
+        </details>
+        <details>
+          <summary>Is the mobile layout supported?</summary>
+          <p>Yes. The bar is responsive and tested on mobile product pages and the cart.</p>
+        </details>
+        <details>
+          <summary>Do I need a separate app for the cart page?</summary>
+          <p>No. The same app covers product pages and the cart; you switch each position independently in the settings.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="notice" style="text-align:center;">
+          <h2 style="margin:0 0 8px;">Add the cart progress bar</h2>
+          <p style="margin:0 0 18px; color:var(--muted);">Turn the cart position on in the app settings; the bar updates with the cart automatically.</p>
+          <div class="btn-row">
+            <a class="btn btn-primary" href="mailto:service@woozenlab.com?subject=Cart%20progress%20bar">Get started</a>
+            <a class="btn btn-ghost" href="index.html#features">Compare features</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="notice">
+          <h2 style="margin:0 0 8px;">Related guides</h2>
+          <p style="margin:0;">
+            <a href="free-shipping-bar.html">Free shipping bar</a> ·
+            <a href="free-shipping-threshold.html">Free shipping threshold</a> ·
+            <a href="shipping-estimate.html">Shipping estimate</a> ·
+            <a href="upsell-progress-bar.html">Progress bar for add-ons</a>
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="copyright">© <span data-year>2026</span> woozenlab · blithe · Suzhou, Jiangsu, China</div>
+      <div class="links">
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="mailto:service@woozenlab.com">service@woozenlab.com</a>
+        <a href="tel:+8615599012283">+86 155 9901 2283</a>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
